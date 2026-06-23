@@ -98,9 +98,6 @@ const AdminDashboard = () => {
               Unlock Dashboard
             </button>
           </form>
-          <p style={{ marginTop: '1.5rem', fontSize: '0.875rem', color: '#6b7280' }}>
-            Hint: default password is "admin123"
-          </p>
         </div>
       </div>
     );

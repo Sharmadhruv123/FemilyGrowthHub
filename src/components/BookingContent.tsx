@@ -67,7 +67,7 @@ const BookingContent = () => {
             </div>
 
             <div className="form-group hc-mt-6">
-              <label htmlFor="program">Program of Interest *</label>
+              <label htmlFor="program">Programs *</label>
               <select id="program" name="program" required value={formData.program} onChange={handleChange}>
                 <option value="The Rise of a Leader™">The Rise of a Leader™ (For Students)</option>
                 <option value="Legacy Parenting™">Legacy Parenting™ (For Parents)</option>

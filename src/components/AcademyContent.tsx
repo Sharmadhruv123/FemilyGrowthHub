@@ -61,7 +61,7 @@ const AcademyContent = () => {
       <section 
         className="hc-hero-section panel-dark"
         style={{
-          backgroundImage: 'linear-gradient(rgba(26, 26, 26, 0.45), rgba(26, 26, 26, 0.65)), url("/_MG_00710.jpg.jpeg")',
+          backgroundImage: 'linear-gradient(rgba(26, 26, 26, 0.45), rgba(26, 26, 26, 0.65)), url("/_MG_0713.JPG.jpeg")',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           minHeight: '85vh',

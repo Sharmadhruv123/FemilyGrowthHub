@@ -66,7 +66,7 @@ const HomeContent = ({ setCurrentPage }: HomeContentProps) => {
       <section 
         className="hc-crisis-section hc-relative"
         style={{
-          backgroundImage: 'linear-gradient(rgba(249, 245, 238, 0.15), rgba(249, 245, 238, 0.3)), url("/images/crisis_main_bg.png")',
+          backgroundImage: 'linear-gradient(rgba(249, 245, 238, 0.4), rgba(249, 245, 238, 0.6)), url("/images/crisis_main_bg.png")',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed',
