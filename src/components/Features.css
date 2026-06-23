@@ -1,0 +1,117 @@
+.tutors-section {
+  position: relative;
+  padding-top: 120px;
+}
+
+.tutors-header {
+  margin-bottom: 80px;
+  max-width: 600px;
+}
+
+.star-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #e0f2fe;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.section-title-large {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #0a0a0a;
+}
+
+.tutors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.tutor-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.tutor-image-container {
+  position: relative;
+  margin-bottom: 20px;
+  border-radius: 24px;
+  overflow: visible;
+  padding: 20px 20px 0 20px;
+  background-color: #f1f5f9;
+}
+
+.tutor-bg-shape {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 60px;
+  height: 60px;
+  background-color: #f1f5f9;
+  border-radius: 50%;
+  z-index: 0;
+  display: none; /* Can be enabled if exact shape match is needed */
+}
+
+.tutor-image {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 16px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  display: block;
+  position: relative;
+  z-index: 1;
+}
+
+/* Make image bottom blend or be cut off nicely */
+.tutor-card:nth-child(2) .tutor-image-container {
+  background-color: #e2e8f0;
+}
+
+.tutor-card:nth-child(3) .tutor-image-container {
+  background-color: #cbd5e1;
+  border-top-right-radius: 60px;
+}
+
+.tutor-info h3 {
+  font-size: 20px;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.tutor-info p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.tutors-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -20px;
+}
+
+.view-all-link-bottom {
+  color: var(--accent-blue);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  .tutors-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .tutor-card {
+    margin-top: 0 !important;
+  }
+}

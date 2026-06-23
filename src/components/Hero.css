@@ -1,0 +1,230 @@
+.hero-section {
+  padding-top: 140px;
+  padding-bottom: 80px;
+  position: relative;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Left Side */
+.hero-left {
+  position: relative;
+  z-index: 10;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 60px;
+  color: #0a0a0a;
+}
+
+.hero-features-list {
+  margin-top: 40px;
+  max-width: 300px;
+}
+
+.hero-feature-item {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.hero-feature-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: flex-start;
+  color: var(--accent-blue);
+}
+
+.hero-feature-text h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+  color: #111827;
+}
+
+.hero-feature-text p {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #64748b;
+}
+
+/* Right Side / Center Visual */
+.hero-visual {
+  position: relative;
+  height: 600px;
+  width: 100%;
+}
+
+.main-dark-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%; /* Makes it overlap nicely */
+  max-width: 800px;
+  background-color: #0d0f14;
+  border-radius: 12px;
+  padding: 30px 40px;
+  color: white;
+  z-index: 5;
+  box-shadow: var(--shadow-floating);
+  overflow: hidden;
+}
+
+.dark-card-header {
+  margin-bottom: 60px;
+}
+
+.dark-card-logo {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.dark-card-nav {
+  display: flex;
+  gap: 24px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  align-items: center;
+  color: #9ca3af;
+}
+
+.dark-card-nav span {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.dark-card-nav span:hover {
+  color: white;
+}
+
+.sign-in-btn {
+  border: 1px solid #374151;
+  padding: 6px 16px;
+  border-radius: 4px;
+  color: white !important;
+}
+
+.dark-card-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.dark-card-content h2 {
+  font-size: 32px;
+  color: white;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.dark-card-content p {
+  font-size: 13px;
+  color: #9ca3af;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.start-btn {
+  background-color: #0ea5e9;
+  font-size: 12px;
+  padding: 10px 24px;
+}
+
+.dark-card-image {
+  position: relative;
+  height: 300px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dark-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Floating Profile Cards */
+.floating-profile-card {
+  position: absolute;
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: var(--shadow-lg);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+}
+
+.floating-profile-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.floating-card-info h4 {
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.floating-card-info p {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.card-1 {
+  top: -20px;
+  right: -100px;
+}
+
+.card-2 {
+  bottom: 80px;
+  right: -50px;
+}
+
+.view-all-link {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  color: var(--accent-blue);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .main-dark-card {
+    width: 100%;
+    position: relative;
+  }
+  
+  .card-1, .card-2 {
+    display: none;
+  }
+  
+  .hidden-mobile {
+    display: none;
+  }
+  
+  .hero-visual {
+    height: auto;
+  }
+}

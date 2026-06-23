@@ -1,0 +1,88 @@
+.booking-form-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem;
+  border-radius: 24px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .booking-form-wrapper {
+    padding: 2rem 1.5rem;
+  }
+}
+
+.booking-form-wrapper .form-group {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin-top: 0.75rem;
+}
+
+.booking-form-wrapper .form-group label {
+  position: absolute;
+  top: -10px;
+  left: 12px;
+  background-color: var(--panel-dark);
+  color: var(--accent-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0 6px;
+  z-index: 1;
+}
+
+.booking-form-wrapper .form-group input,
+.booking-form-wrapper .form-group select,
+.booking-form-wrapper .form-group textarea {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 14px 16px;
+  color: #fff;
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  transition: all var(--transition-fast);
+}
+
+.booking-form-wrapper .form-group input:focus,
+.booking-form-wrapper .form-group select:focus,
+.booking-form-wrapper .form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  background-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+}
+
+.booking-form-wrapper .form-group select option {
+  background-color: var(--panel-dark);
+  color: #fff;
+}
+
+.booking-form-wrapper .form-group textarea {
+  resize: vertical;
+}
+
+.booking-form-wrapper .form-group input::placeholder,
+.booking-form-wrapper .form-group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Fix for Browser Autofill overriding background colors */
+.booking-form-wrapper .form-group input:-webkit-autofill,
+.booking-form-wrapper .form-group input:-webkit-autofill:hover, 
+.booking-form-wrapper .form-group input:-webkit-autofill:focus, 
+.booking-form-wrapper .form-group input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #242424 inset !important;
+  -webkit-text-fill-color: white !important;
+  transition: background-color 5000s ease-in-out 0s;
+}

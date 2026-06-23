@@ -1,0 +1,245 @@
+/* ProgramContent CSS - Mindco Aesthetic */
+
+.program-container {
+  overflow: hidden;
+  position: relative;
+}
+
+.pc-hero-card {
+  padding: 5rem 2rem;
+  border-radius: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.pc-program-header {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pc-grid-overview {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 992px) {
+  .pc-grid-overview {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pc-overview-card {
+  padding: 3rem;
+  border-radius: 24px;
+}
+
+.pc-learning-areas {
+  padding: 3rem;
+  border-radius: 24px;
+}
+
+.pc-areas-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 600px) {
+  .pc-areas-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pc-area-item {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.pc-areas-grid-dark .pc-area-item {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.pc-grid-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 768px) {
+  .pc-grid-details {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.pc-detail-box {
+  padding: 2rem;
+  border-radius: 20px;
+  height: 100%;
+}
+
+.pc-simple-list {
+  list-style: none;
+  padding: 0;
+}
+
+.pc-simple-list li {
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+.pc-simple-list li strong {
+  color: var(--text-primary);
+}
+
+.bg-white {
+  background-color: #ffffff;
+}
+
+.pc-cta-box {
+  padding: 4rem 2rem;
+  border-radius: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pc-hero-card { padding: 3rem 1.5rem; }
+  .pc-overview-card { padding: 2rem; }
+  .pc-area-item { padding: 1.5rem; }
+}
+
+/* GLASSMORPHISM UTILITIES */
+.glass-light {
+  background-color: rgba(253, 251, 247, 0.45) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-dark {
+  background-color: rgba(26, 39, 33, 0.5) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* BOOKING MODAL */
+.booking-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.booking-modal-content {
+  background-color: var(--bg-primary);
+  border-radius: 20px;
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.booking-modal-content::-webkit-scrollbar {
+  display: none;
+}
+
+.booking-modal-header {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-primary);
+  z-index: 10;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+  background-color: var(--bg-secondary);
+  color: var(--text-dark);
+}
+
+.booking-modal-form {
+  padding: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--bg-secondary);
+  color: var(--text-dark);
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+@media (min-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
